@@ -1,0 +1,40 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing:border-box;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+    background-color: rgb(245, 227, 227);
+
+}
+form{
+    height: 77%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+button{
+    font-size: xxx-larger;
+   background-color:  rgb(120, 120, 243);
+   size: 200px;
+}
+h1{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+p{
+    margin: 10px;
+    font-size: larger;
+
+}
+input{
+    margin: 10px;
+    font-size: larger;
+}
